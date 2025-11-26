@@ -1,0 +1,24 @@
+21:31:30.596 [TestNG-tests-1] testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest ****
+21:31:30.879 [TestNG-tests-1] testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+21:31:30.903 [TestNG-tests-2] testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest ****
+21:31:31.087 [TestNG-tests-2] testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+21:31:31.504 [TestNG-tests-1] testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+21:31:31.511 [TestNG-tests-1] testCases.TC001_AccountRegistrationTest - Providing customer details
+21:31:31.600 [TestNG-tests-2] testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+21:31:31.600 [TestNG-tests-2] testCases.TC001_AccountRegistrationTest - Providing customer details
+21:31:34.316 [TestNG-tests-2] testCases.TC001_AccountRegistrationTest - Validating expected Message...
+21:31:34.762 [TestNG-tests-1] testCases.TC001_AccountRegistrationTest - Validating expected Message...
+21:31:44.380 [TestNG-tests-2] testCases.TC001_AccountRegistrationTest - Test Failed ....
+21:31:44.380 [TestNG-tests-2] testCases.TC001_AccountRegistrationTest - Debug logs..
+21:31:44.380 [TestNG-tests-2] testCases.TC001_AccountRegistrationTest - *** Ended TC001_AccountRegistrationTest ***
+21:31:44.933 [TestNG-tests-1] testCases.TC001_AccountRegistrationTest - Test Failed ....
+21:31:44.933 [TestNG-tests-1] testCases.TC001_AccountRegistrationTest - Debug logs..
+21:31:44.933 [TestNG-tests-1] testCases.TC001_AccountRegistrationTest - *** Ended TC001_AccountRegistrationTest ***
+21:32:53.949 [TestNG-tests-3] testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest ****
+21:32:55.029 [TestNG-tests-3] testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+21:32:57.960 [TestNG-tests-3] testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+21:32:57.961 [TestNG-tests-3] testCases.TC001_AccountRegistrationTest - Providing customer details
+21:33:02.726 [TestNG-tests-3] testCases.TC001_AccountRegistrationTest - Validating expected Message...
+21:33:12.760 [TestNG-tests-3] testCases.TC001_AccountRegistrationTest - Test Failed ....
+21:33:12.761 [TestNG-tests-3] testCases.TC001_AccountRegistrationTest - Debug logs..
+21:33:12.761 [TestNG-tests-3] testCases.TC001_AccountRegistrationTest - *** Ended TC001_AccountRegistrationTest ***

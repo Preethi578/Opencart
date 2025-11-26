@@ -1,0 +1,16 @@
+21:27:27.002 [main] testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest ****
+21:27:27.597 [main] testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+21:27:28.185 [main] testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+21:27:28.190 [main] testCases.TC001_AccountRegistrationTest - Providing customer details
+21:27:30.195 [main] testCases.TC001_AccountRegistrationTest - Validating expected Message...
+21:27:40.366 [main] testCases.TC001_AccountRegistrationTest - Test Failed ....
+21:27:40.367 [main] testCases.TC001_AccountRegistrationTest - Debug logs..
+21:27:40.371 [main] testCases.TC001_AccountRegistrationTest - *** Ended TC001_AccountRegistrationTest ***
+21:27:45.390 [main] testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest ****
+21:27:45.648 [main] testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+21:27:46.059 [main] testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+21:27:46.064 [main] testCases.TC001_AccountRegistrationTest - Providing customer details
+21:27:47.909 [main] testCases.TC001_AccountRegistrationTest - Validating expected Message...
+21:27:58.006 [main] testCases.TC001_AccountRegistrationTest - Test Failed ....
+21:27:58.006 [main] testCases.TC001_AccountRegistrationTest - Debug logs..
+21:27:58.011 [main] testCases.TC001_AccountRegistrationTest - *** Ended TC001_AccountRegistrationTest ***

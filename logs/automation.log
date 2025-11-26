@@ -1,0 +1,10 @@
+13:01:10.765 [main] testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest ****
+13:01:10.908 [main] testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+13:01:11.223 [main] testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+13:01:11.223 [main] testCases.TC001_AccountRegistrationTest - Providing customer details
+13:01:12.861 [main] testCases.TC001_AccountRegistrationTest - Validating expected Message...
+13:01:22.910 [main] testCases.TC001_AccountRegistrationTest - Test Failed ....
+13:01:22.910 [main] testCases.TC001_AccountRegistrationTest - Debug logs..
+13:01:22.912 [main] testCases.TC001_AccountRegistrationTest - *** Ended TC001_AccountRegistrationTest ***
+13:01:24.539 [main] testCases.TC002_LoginTest - **** Starting TC002_LoginTest ****
+13:01:25.796 [main] testCases.TC002_LoginTest - *** Ended TC002_LoginTest ***
